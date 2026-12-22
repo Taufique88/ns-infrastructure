@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Contact Us - NS Infrastructure</title>
+  <meta name="description" content="Get in touch with NS Infrastructure for plots, houses and flats. Call, email or visit our office.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">NS</span>
+        <span class="logo-text">Infrastructure</span>
+      </a>
+      <nav id="nav">
+        <a href="index.html">Home</a>
+        <a href="properties.html">Properties</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="#contact-form" class="btn-nav">Get in Touch</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="eyebrow light">Reach Out</p>
+      <h1>Contact Us</h1>
+      <p class="page-hero-sub">
+        Have a question about a property? Need advice? We're just one message away.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT CARDS -->
+  <section class="section" style="padding-bottom: clamp(30px, 4vw, 50px);">
+    <div class="container">
+      <div class="services-grid">
+        <a href="tel:+91XXXXXXXXXX" class="service-card reveal">
+          <div class="service-icon">📞</div>
+          <h3>Call Us</h3>
+          <p>+91-XXXXXXXXXX</p>
+          <span class="service-link">Tap to Call →</span>
+        </a>
+
+        <a href="mailto:info@nsinfrastructure.com" class="service-card reveal">
+          <div class="service-icon">✉️</div>
+          <h3>Email Us</h3>
+          <p>info@nsinfrastructure.com</p>
+          <span class="service-link">Send Email →</span>
+        </a>
+
+        <a href="https://wa.me/91XXXXXXXXXX" target="_blank" class="service-card reveal">
+          <div class="service-icon">💬</div>
+          <h3>WhatsApp</h3>
+          <p>Chat with us instantly</p>
+          <span class="service-link">Open WhatsApp →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM + INFO -->
+  <section class="section section-alt" id="contact-form">
+    <div class="container contact-grid">
+
+      <!-- Left: info -->
+      <div class="contact-info reveal">
+        <p class="eyebrow">Get in Touch</p>
+        <h2>Let's Talk About<br>Your Property Needs</h2>
+        <p class="why-text">
+          Whether you're buying your first plot, selling a house, or looking for
+          the perfect flat — we're here to help. Reach out via phone, WhatsApp,
+          email or just fill the form.
+        </p>
+
+        <div class="contact-details">
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📍</div>
+            <div>
+              <h4>Visit Our Office</h4>
+              <p>Your Office Address<br>City, State – PIN Code</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">🕒</div>
+            <div>
+              <h4>Working Hours</h4>
+              <p>Monday – Saturday: 9:00 AM – 7:00 PM<br>Sunday: Closed</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-detail-icon">📞</div>
+            <div>
+              <h4>Direct Line</h4>
+              <p><a href="tel:+91XXXXXXXXXX">+91-XXXXXXXXXX</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="social-links contact-socials">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="Twitter">t</a>
+          <a href="#" aria-label="YouTube">y</a>
+        </div>
+      </div>
+
+      <!-- Right: form -->
+      <form id="inquiryForm" class="inquiry-form lead-form reveal">
+        <div class="lead-form-heading">
+          <h3>Let’s find the right property for you</h3>
+          <p>Complete your requirement and our advisor will get back to you.</p>
+        </div>
+        <div class="lead-form-section"><span>01</span> Your contact details</div>
+        <label class="lead-field">First name *
+          <input type="text" name="firstName" autocomplete="given-name" maxlength="60" placeholder="e.g. Rahul" required>
+        </label>
+        <label class="lead-field">Last name *
+          <input type="text" name="lastName" autocomplete="family-name" maxlength="60" placeholder="e.g. Sharma" required>
+        </label>
+        <label class="lead-field">Mobile number *
+          <input type="tel" name="phone" autocomplete="tel" inputmode="numeric" pattern="[0-9]{10}" minlength="10" maxlength="10" placeholder="10-digit mobile number" required>
+        </label>
+        <label class="lead-field lead-field-wide">Email address *
+          <input type="email" name="email" autocomplete="email" maxlength="160" placeholder="you@example.com" required>
+        </label>
+
+        <div class="lead-form-section"><span>02</span> Property requirement</div>
+        <label class="lead-field">Property type *
+          <select name="type" required>
+            <option value="">Choose property type</option>
+            <option>Plot</option>
+            <option>House</option>
+            <option>Flat</option>
+            <option>Not sure yet</option>
+          </select>
+        </label>
+        <label class="lead-field">Preferred city or locality *
+          <input type="text" name="location" maxlength="120" placeholder="e.g. Bhopal, Indore" required>
+        </label>
+        <label class="lead-field"><span data-budget-label>Budget range for selected property *</span>
+          <select name="budget" required>
+            <option value="">Choose a budget</option>
+            <option>Under ₹10 lakh</option>
+            <option>₹10–25 lakh</option>
+            <option>₹25–50 lakh</option>
+            <option>₹50 lakh–₹1 crore</option>
+            <option>Above ₹1 crore</option>
+            <option>Flexible</option>
+          </select>
+        </label>
+        <label class="lead-field">Required area (sq ft) *
+          <input type="number" name="size" min="1" max="1000000" step="1" inputmode="numeric" placeholder="e.g. 1200" required>
+        </label>
+        <label class="lead-field">When are you planning? *
+          <select name="timeframe" required>
+            <option value="">Choose a timeframe</option>
+            <option>As soon as possible</option>
+            <option>Within 1–3 months</option>
+            <option>Within 3–6 months</option>
+            <option>Just exploring</option>
+          </select>
+        </label>
+        <label class="lead-field lead-field-wide">Your address *
+          <textarea name="address" autocomplete="street-address" minlength="5" maxlength="300" rows="2" placeholder="House/flat, street, locality, city" required></textarea>
+        </label>
+        <label class="lead-field lead-field-wide">Tell us more about your requirement *
+          <textarea name="message" minlength="10" maxlength="1000" rows="3" placeholder="Share any important details or questions (at least 10 characters)." required></textarea>
+        </label>
+        <label class="lead-consent">
+          <input type="checkbox" name="consent" value="Yes" required>
+          <span>I agree to be contacted about this enquiry. *</span>
+        </label>
+        <button type="submit" class="btn btn-gold lead-submit">Get my property recommendations <span>→</span></button>
+        <p class="lead-form-footnote">Your details are used only to respond to this request.</p>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="section" style="padding-top: clamp(40px, 6vw, 70px); padding-bottom: 0;">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Find Us</p>
+        <h2>Our Location</h2>
+        <p class="subtitle">Visit us at our office — we'd love to meet you in person.</p>
+      </div>
+    </div>
+    <div class="map-wrap reveal">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.123456789!2d77.4126!3d23.2599!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDE1JzM1LjYiTiA3N8KwMjQnNDUuNCJF!5e0!3m2!1sen!2sin!4v1234567890"
+        width="100%"
+        height="450"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="NS Infrastructure Office Location">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Common Questions</p>
+        <h2>Frequently Asked Questions</h2>
+        <p class="subtitle">Quick answers to what most clients want to know.</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary>
+            <span>How do I know the property documents are genuine?</span>
+            <span class="faq-icon">+</span>
+          </summary>
+          <div class="faq-answer">
+            <p>Every property we list goes through a legal verification process. We check titles, ownership history, encumbrances and other documents before presenting them to you. You can also have your own lawyer review the paperwork before finalizing.</p>
+          </div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>
+            <span>Do you charge buyers any fee?</span>
+            <span class="faq-icon">+</span>
+          </summary>
+          <div class="faq-answer">
+            <p>Our pricing is fully transparent. Any service charge or brokerage is disclosed upfront — no hidden fees, no surprises. You'll know exactly what you're paying before signing anything.</p>
+          </div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>
+            <span>Can you help with the loan and registration process?</span>
+            <span class="faq-icon">+</span>
+          </summary>
+          <div class="faq-answer">
+            <p>Yes. We assist with home loans, documentation, stamp duty calculation and the full registration process. From bank paperwork to final registration, we guide you at every step.</p>
+          </div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>
+            <span>How long does the entire process take?</span>
+            <span class="faq-icon">+</span>
+          </summary>
+          <div class="faq-answer">
+            <p>Timeline depends on the property and financing. Typically, from selecting a property to registration takes 2–6 weeks. We keep you updated at every stage so there are no surprises.</p>
+          </div>
+        </details>
+
+        <details class="faq-item reveal">
+          <summary>
+            <span>Do you offer properties outside Madhya Pradesh?</span>
+            <span class="faq-icon">+</span>
+          </summary>
+          <div class="faq-answer">
+            <p>Currently, we focus on Madhya Pradesh with strong presence in Bhopal, Indore and Jabalpur. For other locations, contact us — we can connect you with trusted partners.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container cta-inner reveal">
+      <div>
+        <h2>Still Have Questions?</h2>
+        <p>Call us directly — we're happy to help.</p>
+      </div>
+      <a href="tel:+91XXXXXXXXXX" class="btn btn-gold">Call Now →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html" class="logo footer-logo">
+          <span class="logo-mark">NS</span>
+          <span class="logo-text">Infrastructure</span>
+        </a>
+        <p class="footer-about">
+          Premium real estate solutions for plots, houses and flats.
+          Trusted, transparent and reliable since 2010.
+        </p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="Twitter">t</a>
+          <a href="#" aria-label="YouTube">y</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="properties.html?type=Plot">Plots</a></li>
+          <li><a href="properties.html?type=House">Houses</a></li>
+          <li><a href="properties.html?type=Flat">Flats</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="contact-list">
+          <li>📞 +91-XXXXXXXXXX</li>
+          <li>✉️ info@nsinfrastructure.com</li>
+          <li>📍 Your Office Address, City</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 NS Infrastructure. All rights reserved.</p>
+        <p>Designed with ❤ for your dream home.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/91XXXXXXXXXX" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <span>💬</span>
+  </a>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="js/google-sheets-config.js"></script>
+  <script src="js/leads.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/inquiry.js"></script>
+</body>
+</html>
